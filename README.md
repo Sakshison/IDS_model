@@ -1,7 +1,8 @@
 # Network Intrusion Detection: Comparing Six ML Classifiers on KDD Cup 1999
 
 Compares six classical machine learning models for detecting network attacks, using the KDD Cup 1999 (10%) dataset.
-Based on my paper *Comparative Study of Intrusion Detection Systems Using ML* (Springer, ICICC 2025).
+Cleaned-up re-implementation of the experiments in our paper *Comparative Study of Intrusion Detection Systems Using ML* (Springer, ICICC 2025, co-authored): https://link.springer.com/chapter/10.1007/978-981-96-7134-2_29
+Numbers differ from the paper because this version removes duplicate records, splits before fitting and reports macro-F1
 
 ## Problem
 An intrusion detection system (IDS) must label each network connection as normal traffic or one of four attack types.
@@ -75,3 +76,4 @@ pip install -r requirements.txt
 python ids_rewrite.py --data kddcup.data_10_percent_corrected --out results
 ```
 Download the dataset from the UCI KDD archive (`kddcup.data_10_percent.gz`) and unzip it. Do not commit the data file to the repo.
+Source: UCI KDD Archive, KDD Cup 1999 data.
