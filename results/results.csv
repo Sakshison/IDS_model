@@ -1,0 +1,7 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1,Train time (s),Predict time (s)
+Random Forest,0.9993,0.9965,0.9244,0.9538,3.1263,0.2205
+Decision Tree,0.999,0.9139,0.8996,0.9062,2.539,0.0829
+KNN,0.9984,0.9526,0.854,0.8819,0.2482,10.2922
+Logistic Regression,0.9967,0.9461,0.8485,0.8806,60.7814,0.0724
+SVM (RBF),0.9972,0.7873,0.7745,0.7808,3.3942,3.6755
+Naive Bayes,0.6265,0.454,0.6803,0.3229,0.4079,0.2719
